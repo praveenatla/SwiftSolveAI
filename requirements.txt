@@ -1,0 +1,7 @@
+google-adk>=1.25.0
+google-genai>=1.0.0
+python-dotenv>=1.0.1
+google-cloud-logging>=3.0.0
+# Vertex AI support is now bundled in google-genai, 
+# but we add this for environment parity:
+google-cloud-aiplatform>=1.70.0

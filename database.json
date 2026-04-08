@@ -1,0 +1,20 @@
+{
+  "orders": [
+    {"id": "ORD-101", "customer": "Praveen", "item": "Gemini Ultra Laptop", "price": 1500.00, "status": "Delivered", "delivery_date": "2026-03-25", "notes": "Screen flickering reported."},
+    {"id": "ORD-102", "customer": "Alice", "item": "Neural Earbuds", "price": 199.00, "status": "Shipped", "delivery_date": "2026-04-10", "notes": "Standard shipping."},
+    {"id": "ORD-103", "customer": "Bob", "item": "AI Developer Kit", "price": 450.00, "status": "Delivered", "delivery_date": "2026-02-15", "notes": "Past return window."},
+    {"id": "ORD-104", "customer": "Charlie", "item": "Quantum Keyboard", "price": 120.00, "status": "Processing", "delivery_date": null, "notes": "Backordered."},
+    {"id": "ORD-105", "customer": "Diana", "item": "Holographic Monitor", "price": 899.00, "status": "Delivered", "delivery_date": "2026-04-01", "notes": "Customer loves it."},
+    {"id": "ORD-106", "customer": "Ethan", "item": "Titanium Mouse", "price": 85.00, "status": "Cancelled", "delivery_date": null, "notes": "Refunded."},
+    {"id": "ORD-107", "customer": "Fiona", "item": "Smart Desk", "price": 1100.00, "status": "Delivered", "delivery_date": "2026-03-30", "notes": "High-value item."},
+    {"id": "ORD-108", "customer": "George", "item": "Cloud Router", "price": 150.00, "status": "Shipped", "delivery_date": "2026-04-12", "notes": "In transit."},
+    {"id": "ORD-109", "customer": "Hannah", "item": "VR Headset", "price": 599.00, "status": "Delivered", "delivery_date": "2026-04-05", "notes": "Needs setup help."},
+    {"id": "ORD-110", "customer": "Ian", "item": "Graphic Tablet", "price": 350.00, "status": "Delivered", "delivery_date": "2026-03-10", "notes": "Box was damaged on arrival."}
+  ],
+  "return_policy": {
+    "window_days": 30,
+    "conditions": "Returns only allowed for 'Delivered' items within 30 days. Shipped items can only be cancelled, not returned.",
+    "high_value_threshold": 1000.00,
+    "high_value_rule": "Items over $1000 require manual Manager review even if within window."
+  }
+}
